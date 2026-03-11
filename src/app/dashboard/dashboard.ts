@@ -519,7 +519,7 @@ export class Dashboard implements OnInit, OnDestroy {
             }
 
             if (Array.isArray(details) && details.length === 0) {
-              this.error = 'No Products found';
+              this.error = 'No products found';
 
               this.clearListings();
               this.rawRemoteResults = {};
